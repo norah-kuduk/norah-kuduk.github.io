@@ -1,0 +1,21 @@
+---
+title: "Forecasting Citi Bike Station Demand in NYC"
+description: "A spatio-temporal graph attention network for hourly bike inflow and outflow at 700+ stations."
+date: 2026-04-15
+categories: [Deep Learning, PyTorch, Graph Neural Networks, Forecasting]
+# image: thumbnail.png   # TODO
+---
+
+*Distributed Computing for Big Data, LSE, 2026.*
+
+## The question
+Can we forecast hourly bike inflow and outflow at each station well enough to support rebalancing and reduce empty or full stations?
+
+## Approach
+I built a spatio-temporal graph attention network (MWI-DSTGAT) for 700+ NYC Citi Bike stations. The spatial graph comes from station coordinates and flow patterns, and hourly NYC weather enters through a dedicated injection mechanism. I benchmarked it against LSTM, GRU and ARIMA baselines across ~30M trips spanning 2013–2023. It is implemented in PyTorch, a deliberate and documented departure from the assignment's TensorFlow specification.
+
+## Results
+<!-- TODO: add headline metrics vs baselines -->
+
+## Links
+- Code: TODO

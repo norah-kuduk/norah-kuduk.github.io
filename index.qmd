@@ -19,16 +19,20 @@ about:
 ---
 :::{#hero-heading}
 
-*Last updated July 2026 — currently finishing my MSc dissertation at LSE, open to data science and analytics opportunities from September 2026.*
+I build forecasting and statistical models that turn messy real-world data into decisions. I recently completed an MSc in Data Science at the London School of Economics (Distinction), where my dissertation extends the Elo rating system for football match prediction and beats canonical Elo on out-of-sample log-loss. Before that I studied Computer Science and Statistics at St. Lawrence University.
 
-I build data-driven tools and models that turn complex information into clearer insights. I'm completing an MSc in Data Science at the London School of Economics (graduating September 2026), where my dissertation develops an augmented Elo rating system for football match outcome prediction — combining a four-stage optimisation pipeline (backpropagation through time, ISTA, SAGA, cross-validation) to beat canonical Elo on out-of-sample log-loss. I hold a BSc in Computer Science and Statistics from St. Lawrence University.
-
-My broader project work spans Bayesian inference on football league data, interactive Shiny applications for F1 telemetry, graph neural networks for urban mobility forecasting, and distributed ML pipelines on GCP — hands-on experience across the full data science stack, from messy real-world data to deployed models.
-
-I'm drawn to data science and analytics roles where I can work as part of a team to uncover patterns in real-world data and translate them into decisions that matter, with a particular interest in sports, betting, and motorsport analytics. Though, I am open to strong opportunities across industries. Outside of technical work, I've sharpened my ability to communicate ideas to different audiences through competitive swim coaching and academic mentoring, skills I can bring directly into a new team.
+I'm looking for data science and analytics roles in the US or London, especially commercial analytics in sports and entertainment, with a particular interest in betting and motorsport. I'm open to strong opportunities in other industries too. Coaching competitive swimming and mentoring students has taught me to explain technical ideas to different audiences, and I'd bring that to a team.
 
 If anything here interests you, feel free to reach out!
 
+## Featured projects
+
+- **[Augmented Elo for football match prediction](projects/football-ranking/index.qmd)**: a learned extension of Elo, benchmarked against Dixon-Coles, FIFA rankings and market odds
+- **[Flight delay severity prediction](projects/flight-delays/index.qmd)**: a two-stage Spark MLlib pipeline on 3.48M flights
+- **[Bayesian tracking of WSL team strength](projects/wsl-bayesian/index.qmd)**: Gibbs sampling and Kalman filtering on women's football data
+- **[F1 Miami Grand Prix dataset](projects/f1-miami-gp/index.qmd)**: a published teaching dataset for the SCORE Network
+
+[See all projects](projects/index.qmd)
 
 ## Education
 **The London School of Economics and Political Science** | London, UK

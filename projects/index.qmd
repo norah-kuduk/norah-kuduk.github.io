@@ -1,0 +1,13 @@
+---
+title: "Projects"
+listing:
+  contents: "*/index.qmd"      # folders starting with _ are ignored
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  fields: [image, title, description, categories]
+  categories: true
+page-layout: full
+---
+
+Selected work in forecasting, Bayesian modelling, large-scale ML and motorsport analytics.

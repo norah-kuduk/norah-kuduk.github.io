@@ -68,9 +68,16 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles/styles.css">
+<meta property="og:title" content="Norah Kuduk">
+<meta property="og:image" content="https://norah-kuduk.github.io/profile.jpeg">
+<meta property="og:site_name" content="Norah Kuduk">
+<meta name="twitter:title" content="Norah Kuduk">
+<meta name="twitter:image" content="https://norah-kuduk.github.io/profile.jpeg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -97,16 +104,28 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./projects.html"> 
-<span class="menu-text">Projects</span></a>
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./experience.html"> 
-<span class="menu-text">Experience</span></a>
+    <a class="nav-link" href="./projects/index.html"> 
+<span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
 <span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/norah-kuduk"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/norah-kuduk/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -146,21 +165,37 @@ ul.task-list li input[type="checkbox"] {
     <i class="bi bi-github"></i>
      <span class="about-link-text">Github</span>
   </a>
+  <a href="/Norah_Kuduk_Resume.pdf" class="about-link" rel="" target="">
+    <i class="bi bi-file-earmark-pdf"></i>
+     <span class="about-link-text">Resume</span>
+  </a>
 </div>
   </div>
   <div class="about-contents"><div id="hero-heading">
-<p>Welcome! I am a data scientist with a strong background in computer science and statistics.</p>
-<p>As a recent graduate of St.&nbsp;Lawrence University, I’ve developed academic mentoring expertise as a Teaching Assistant and Quantitative Resource Center Mentor. In addition, I have developed my communication and work ethic working as a swim coach, lifeguard, and water safety instructor. I am currently pursuing a MSc in Data Science at the London School of Economics and Political Science, with a graduation date of September 2026. I enjoy making complex technical concepts accessible, and my passion lies at the intersection of analytics and sports.</p>
+<p>I build forecasting and statistical models that turn messy real-world data into decisions. I recently completed an MSc in Data Science at the London School of Economics (Distinction), where my dissertation extends the Elo rating system for football match prediction and beats canonical Elo on out-of-sample log-loss. Before that I studied Computer Science and Statistics at St.&nbsp;Lawrence University.</p>
+<p>I’m looking for data science and analytics roles in the US or London, especially commercial analytics in sports and entertainment, with a particular interest in betting and motorsport. I’m open to strong opportunities in other industries too. Coaching competitive swimming and mentoring students has taught me to explain technical ideas to different audiences, and I’d bring that to a team.</p>
+<p>If anything here interests you, feel free to reach out!</p>
+<section id="featured-projects" class="level2">
+<h2 data-anchor-id="featured-projects">Featured projects</h2>
+<ul>
+<li><strong><a href="./projects/football-ranking/index.html">Augmented Elo for football match prediction</a></strong>: a learned extension of Elo, benchmarked against Dixon-Coles, FIFA rankings and market odds</li>
+<li><strong><a href="./projects/flight-delays/index.html">Flight delay severity prediction</a></strong>: a two-stage Spark MLlib pipeline on 3.48M flights</li>
+<li><strong><a href="./projects/wsl-bayesian/index.html">Bayesian tracking of WSL team strength</a></strong>: Gibbs sampling and Kalman filtering on women’s football data</li>
+<li><strong><a href="./projects/f1-miami-gp/index.html">F1 Miami Grand Prix dataset</a></strong>: a published teaching dataset for the SCORE Network</li>
+</ul>
+<p><a href="./projects/index.html">See all projects</a></p>
+</section>
 <section id="education" class="level2">
 <h2 data-anchor-id="education">Education</h2>
-<p><strong>The London School of Economics and Political Science</strong> | London, UK</p>
-<p>MSc in Data Science | Sept 2025 - Sept 2026</p>
-<p><strong>St.&nbsp;Lawrence University</strong> | Canton, NY, USA</p>
-<p>BSc in Computer Science and Statistics | Aug 2021 - May 2025</p>
+<p><strong>The London School of Economics and Political Science</strong> | London, UK MSc in Data Science | Sept 2025 – Sept 2026</p>
+<p><strong>St.&nbsp;Lawrence University</strong> | Canton, NY, USA BSc in Computer Science and Statistics | Aug 2021 – May 2025</p>
 </section>
 <section id="skills" class="level2">
 <h2 data-anchor-id="skills">Skills</h2>
-<p>Java, Python, R, SQL, Shiny, Flutter, Docker, Data Visualization, Machine Learning</p>
+<p><strong>Languages:</strong> Python, Java, SQL, R</p>
+<p><strong>ML &amp; Analytics:</strong> PyTorch, Apache Spark MLlib, Scikit-learn, PySpark, BigQuery, Bayesian Inference, Machine Learning, Deep Learning</p>
+<p><strong>Visualisation:</strong> Shiny, Plotly, Seaborn, ggplot2, Dash, Tableau</p>
+<p><strong>Tools &amp; Infrastructure:</strong> Docker, PostgreSQL, GCP, Flutter, Git</p>
 </section>
 </div></div>
 </div>
@@ -236,7 +271,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/norah-kuduk\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -250,6 +285,11 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -564,8 +604,22 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Norah Kuduk. Built with Quarto.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

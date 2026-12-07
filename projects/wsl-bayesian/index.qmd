@@ -1,0 +1,28 @@
+---
+title: "Tracking Team Strength: Bayesian Inference for the WSL"
+description: "Bayesian regression and Kalman filtering to track evolving team strength in the FA Women's Super League."
+date: 2026-06-15
+categories: [Bayesian, Football, Time Series, Python]
+# image: thumbnail.png   # TODO
+---
+
+*Bayesian Machine Learning, London School of Economics, 2026.*
+
+## The question
+How does team strength evolve over a season, and can we track it well in a league with far less data than the men's game?
+
+## Approach
+I modelled four seasons (2021–25) of FA Women's Super League results with:
+
+- a **Bayesian linear regression** fit with Gibbs sampling, and
+- a **Kalman filter** for dynamic, match-by-match strength tracking.
+
+## Results
+- The Gibbs sampler reached an RMSE of 1.440, narrowly ahead of OLS at 1.441
+- The Kalman filter reached 57.3% match outcome accuracy
+- Estimated strengths correlated strongly with actual league standings (Spearman ~0.90–0.98)
+
+<!-- TODO: add the strength-over-time plot, it's the best visual for this project -->
+
+## Links
+- Code: TODO

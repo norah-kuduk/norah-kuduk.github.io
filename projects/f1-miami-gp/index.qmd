@@ -1,0 +1,18 @@
+---
+title: "F1 Miami Grand Prix Lap Time Dataset"
+description: "A published case study and dataset for the SCORE Network, used to teach statistics."
+date: 2026-03-01
+categories: [Motorsport, R, Statistics, Data Curation]
+# image: thumbnail.png   # TODO
+---
+
+*Published case study, The SCORE Network, 2026. Kuduk & Ramler (2026).*
+
+## What it is
+A co-authored case study and dataset for the SCORE Network's sports data repository: 1,138 rows of lap-by-lap timing data from the 2023 F1 Miami Grand Prix. It is used in statistics classrooms to teach summary statistics, distribution analysis and outlier detection.
+
+## Access
+The dataset is public and free to use with citation.
+
+- [Dataset page](https://data.scorenetwork.org/motor_sports/f1_miami_grand_prix_2023.html)
+- [DOI](https://doi.org/10.17605/OSF.IO/7T34F)

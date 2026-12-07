@@ -1,0 +1,15 @@
+---
+title: "AI-Augmented Physical Therapy App"
+description: "A cross-platform Flutter app for athletes and people managing chronic injuries."
+date: 2025-04-01
+categories: [Flutter, PostgreSQL, Docker, App Development]
+# image: thumbnail.png   # TODO
+---
+
+*Computer Science senior honors project, St. Lawrence University, 2024–25.*
+
+## What it does
+A cross-platform app for athletes and individuals managing chronic injuries, with scheduling, calendar views and a customizable exercise library.
+
+## How it's built
+I designed a relational data model for exercises, routines and user progress, backed by PostgreSQL running in Docker. The build used AI-assisted development workflows (ChatGPT and GitHub Copilot) throughout, which also fed into my summer research on generative AI in software development.

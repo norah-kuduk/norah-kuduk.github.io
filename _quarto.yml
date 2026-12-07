@@ -2,21 +2,39 @@ project:
   type: website
   output-dir: docs
 
+execute:
+  freeze: auto        # heavy analyses only re-run when the source changes
+
 website:
   title: "Norah Kuduk"
+  description: "Data scientist focused on sports and commercial analytics: forecasting, Bayesian modelling and large-scale ML."
+  site-url: https://norah-kuduk.github.io
+  # image: images/social-card.png   # TODO: preview card for LinkedIn/Slack links
+  favicon: images/favicon.png       # optional
   navbar:
     left:
       - text: "About"
-        href: index.html
+        href: index.qmd
+      - text: "CV"
+        href: cv.qmd
       - text: "Projects"
-        href: projects.html
-      - text: "Experience"
-        href: experience.html
+        href: projects/index.qmd
       - text: "Contact"
-        href: contact.html
-  favicon: images/favicon.png   # (optional)
+        href: contact.qmd
+    right:
+      - icon: github
+        href: https://github.com/norah-kuduk
+      - icon: linkedin
+        href: https://www.linkedin.com/in/norah-kuduk/
+  page-footer: "© 2026 Norah Kuduk. Built with Quarto."
+  open-graph: true
+  twitter-card: true
 
 format:
   html:
-    theme: flatly    # Or "journal", "flatly", or your choice
-    css: styles/styles.css # (optional)
+    theme: flatly
+    css: styles/styles.css   # your existing stylesheet
+    code-fold: true
+    code-tools: false
+    smooth-scroll: true
+    link-external-newwindow: true

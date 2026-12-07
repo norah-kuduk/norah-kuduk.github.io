@@ -4,28 +4,147 @@
     "href": "coursework.html",
     "title": "Relevant Coursework",
     "section": "",
-    "text": "Here is some information about relevant courses that I have taken at St. Lawrence.\n\n\n\n\n\n\nNoteCS219 - Techniques of Computer Science\n\n\n\n\n\nAn in-depth look at computing and programming in a high-level language (Java). Introduces more advanced programming problems and more principled programming techniques.\n\n\n\n\n\n\n\n\n\nNoteCS256 - Data Structures\n\n\n\n\n\nAn overview of the essential strategies for the organization, retrieval and processing of data. Topics include arrays, lists, stacks, queues, maps, and trees, as well as an introduction to algorithm analysis.\n\n\n\n\n\n\n\n\n\nNoteCS220 - Computer Organization\n\n\n\n\n\nAn in-depth look at the underlying organization and architecture of modern computer systems. Topics include data representation, the organization of CPUs including caches and the memory hierarchy, digital circuits, machine language, and an introduction to C and assembly language programming.\n\n\n\n\n\n\n\n\n\nNoteCS362 - Algorithm Analysis\n\n\n\n\n\nAn investigation of core techniques for designing and analyzing algorithms for computational problem-solving. Introduces well-known algorithms for common types of problems, and teaches students to evaluate algorithm efficiency.\n\n\n\n\n\n\n\n\n\nNoteCS/DATA345 - Database Systems\n\n\n\n\n\nA look at how data is logically organized, physically stored on a digital device, and queried. Focuses primarily on relational database systems and structured queries. Other topics include non-relational data models, privacy, security, performance, and reliability.\n\n\n\n\n\n\n\n\n\nNoteCS/STAT345 - Statistical & Machine Learning\n\n\n\n\n\nIntroduces techniques for developing advanced models from datasets, for the purposes of better understanding the data and making predictions about future data. Techniques include linear and regularized regression, nearest neighbor classification, support vector machines, decision tree ensembles, and neural networks. Examines real-world applications, both successes and failures, the latter of which often involve data with embedded biases. Students will develop both technical and ethical competence in using some of the most powerful computational tools in data science.\n\n\n\n\n\n\n\n\n\nNoteSTAT213 - Applied Regression Analysis\n\n\n\n\n\nA continuation of Statistics 113 intended for students in the physical, social or behavioral sciences. Topics include simple and multiple linear regression, model diagnostics and testing, residual analysis, transformations, indicator variables, variable selection techniques, logistic regression, and analysis of variance. Most methods assume use of a statistical computing package.\n\n\n\n\n\n\n\n\n\nNoteSTAT/DATA234 - Foundations of Data Science\n\n\n\n\n\nAn introduction to fundamental data science concepts using modern statistical programming languages and software. The course assumes no prior knowledge of programming but a familiarity with basic statistics is required. The course focuses on building essential data science skills such as data manipulation and visualization, basics of programming, string manipulation, and modern data sources (such as web and databases). Emphasis will be placed on building skills applicable to large scale projects.\n\n\n\n\n\n\n\n\n\nNoteMATH280 - A Bridge to Higher Math\n\n\n\n\n\nThis course is designed to introduce students to the concepts and methods of higher mathematics. Techniques of mathematical proof are emphasized. Topics include logic, set theory, relations, functions, induction, cardinality, and others selected by the instructor.\n\n\n\n\n\n\n\n\n\nNoteMATH205 - Multivariable Calculus\n\n\n\n\n\nThis course extends the fundamental concepts and applications of calculus, such as differentiation, integration, graphical analysis and optimization, to functions of several variables. Additional topics include the gradient vector, parametricequations and series.\n\n\n\n\n\n\n\n\n\nNoteMATH217 - Linear Algebra\n\n\n\n\n\nA study of finite dimensional linear spaces, systems of linear equations, matrices, determinants, bases, linear transformations, change of bases and eigen values."
+    "text": "Here is some information about relevant courses that I have taken at St. Lawrence.\n\n\n\n\n\n\nNoteCS219 - Techniques of Computer Science\n\n\n\n\n\nAn in-depth look at computing and programming in a high-level language (Java). Introduces more advanced programming problems and more principled programming techniques.\n\n\n\n\n\n\n\n\n\nNoteCS256 - Data Structures\n\n\n\n\n\nAn overview of the essential strategies for the organization, retrieval and processing of data. Topics include arrays, lists, stacks, queues, maps, and trees, as well as an introduction to algorithm analysis.\n\n\n\n\n\n\n\n\n\nNoteCS220 - Computer Organization\n\n\n\n\n\nAn in-depth look at the underlying organization and architecture of modern computer systems. Topics include data representation, the organization of CPUs including caches and the memory hierarchy, digital circuits, machine language, and an introduction to C and assembly language programming.\n\n\n\n\n\n\n\n\n\nNoteCS362 - Algorithm Analysis\n\n\n\n\n\nAn investigation of core techniques for designing and analyzing algorithms for computational problem-solving. Introduces well-known algorithms for common types of problems, and teaches students to evaluate algorithm efficiency.\n\n\n\n\n\n\n\n\n\nNoteCS/DATA345 - Database Systems\n\n\n\n\n\nA look at how data is logically organized, physically stored on a digital device, and queried. Focuses primarily on relational database systems and structured queries. Other topics include non-relational data models, privacy, security, performance, and reliability.\n\n\n\n\n\n\n\n\n\nNoteCS/STAT345 - Statistical & Machine Learning\n\n\n\n\n\nIntroduces techniques for developing advanced models from datasets, for the purposes of better understanding the data and making predictions about future data. Techniques include linear and regularized regression, nearest neighbor classification, support vector machines, decision tree ensembles, and neural networks. Examines real-world applications, both successes and failures, the latter of which often involve data with embedded biases. Students will develop both technical and ethical competence in using some of the most powerful computational tools in data science.\n\n\n\n\n\n\n\n\n\nNoteSTAT213 - Applied Regression Analysis\n\n\n\n\n\nA continuation of Statistics 113 intended for students in the physical, social or behavioral sciences. Topics include simple and multiple linear regression, model diagnostics and testing, residual analysis, transformations, indicator variables, variable selection techniques, logistic regression, and analysis of variance. Most methods assume use of a statistical computing package.\n\n\n\n\n\n\n\n\n\nNoteSTAT/DATA234 - Foundations of Data Science\n\n\n\n\n\nAn introduction to fundamental data science concepts using modern statistical programming languages and software. The course assumes no prior knowledge of programming but a familiarity with basic statistics is required. The course focuses on building essential data science skills such as data manipulation and visualization, basics of programming, string manipulation, and modern data sources (such as web and databases). Emphasis will be placed on building skills applicable to large scale projects.\n\n\n\n\n\n\n\n\n\nNoteMATH280 - A Bridge to Higher Math\n\n\n\n\n\nThis course is designed to introduce students to the concepts and methods of higher mathematics. Techniques of mathematical proof are emphasized. Topics include logic, set theory, relations, functions, induction, cardinality, and others selected by the instructor.\n\n\n\n\n\n\n\n\n\nNoteMATH205 - Multivariable Calculus\n\n\n\n\n\nThis course extends the fundamental concepts and applications of calculus, such as differentiation, integration, graphical analysis and optimization, to functions of several variables. Additional topics include the gradient vector, parametricequations and series.\n\n\n\n\n\n\n\n\n\nNoteMATH217 - Linear Algebra\n\n\n\n\n\nA study of finite dimensional linear spaces, systems of linear equations, matrices, determinants, bases, linear transformations, change of bases and eigen values.\n\n\n\n\n\n\n\n\n\nNoteMATH217 - Linear Algebra\n\n\n\n\n\nA study of finite dimensional linear spaces, systems of linear equations, matrices, determinants, bases, linear transformations, change of bases and eigen values."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Norah Kuduk",
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience",
     "section": "",
-    "text": "LinkedIn\n  \n  \n    \n     Github\n  \n\n  \n  \nWelcome! I am a data scientist with a strong background in computer science and statistics.\nAs a recent graduate of St. Lawrence University, I’ve developed academic mentoring expertise as a Teaching Assistant and Quantitative Resource Center Mentor. In addition, I have developed my communication and work ethic working as a swim coach, lifeguard, and water safety instructor. I am currently pursuing a MSc in Data Science at the London School of Economics and Political Science, with a graduation date of September 2026. I enjoy making complex technical concepts accessible, and my passion lies at the intersection of analytics and sports.\n\n\nThe London School of Economics and Political Science | London, UK\nMSc in Data Science | Sept 2025 - Sept 2026\nSt. Lawrence University | Canton, NY, USA\nBSc in Computer Science and Statistics | Aug 2021 - May 2025\n\n\n\nJava, Python, R, SQL, Shiny, Flutter, Docker, Data Visualization, Machine Learning"
+    "text": "Water Safety Instructor, Head Lifeguard & Swim Coach | May 2017 – present - Supervise up to twelve lifeguards as head lifeguard - Coach competitive swimmers as a USA Swimming certified coach: training sessions, performance schedules, swim meets and event logistics - Managed the swim academy’s CRM"
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Norah Kuduk",
+    "objectID": "experience.html#rivertown-aquatics",
+    "href": "experience.html#rivertown-aquatics",
+    "title": "Experience",
     "section": "",
-    "text": "The London School of Economics and Political Science | London, UK\nMSc in Data Science | Sept 2025 - Sept 2026\nSt. Lawrence University | Canton, NY, USA\nBSc in Computer Science and Statistics | Aug 2021 - May 2025"
+    "text": "Water Safety Instructor, Head Lifeguard & Swim Coach | May 2017 – present - Supervise up to twelve lifeguards as head lifeguard - Coach competitive swimmers as a USA Swimming certified coach: training sessions, performance schedules, swim meets and event logistics - Managed the swim academy’s CRM"
   },
   {
-    "objectID": "index.html#skills",
-    "href": "index.html#skills",
-    "title": "Norah Kuduk",
+    "objectID": "experience.html#st.-lawrence-university",
+    "href": "experience.html#st.-lawrence-university",
+    "title": "Experience",
+    "section": "St. Lawrence University",
+    "text": "St. Lawrence University\nTeaching Assistant & Peer Mentor | Jan 2023 – May 2025 - Assisted in Techniques of Computer Science and Database Systems courses - Hosted weekly office hours, graded assignments, and reviewed SQL/Java code - Mentored peers in programming, math, and R-based statistics\nSummer Research Fellow | Jun 2024 – Aug 2024 - Developed a physical therapy app in Flutter with a containerized PostgreSQL database - Researched generative AI in data and software development workflows"
+  },
+  {
+    "objectID": "experience.html#leadership",
+    "href": "experience.html#leadership",
+    "title": "Experience",
+    "section": "Leadership",
+    "text": "Leadership\nCaptain, NCAA DIII Varsity Swimming, St. Lawrence University | senior year; SAAC representative 2022–23 Treasurer, Commons College, St. Lawrence University | Mar 2023 – May 2025"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Java, Python, R, SQL, Shiny, Flutter, Docker, Data Visualization, Machine Learning"
+    "text": "Augmented Elo Rating System for Football Match Outcome Prediction\nMSc Capstone, The Ranking Room · London School of Economics · 2026\n\n\nPython PyTorch Optimisation\n\n\nDeveloped an augmented Elo rating system that learns team-strength adjustments directly from match data, extending the canonical Elo framework with a four-stage optimisation pipeline: backpropagation through time, ISTA for sparse feature selection, SAGA for stochastic optimisation, and cross-validation for model selection. Rating system is compareed against exisiting methods like Dixon-Coles and FIFA World Ranking, as well as market implied probabilites. Built as part of a three-person capstone partnered with the Trilemma Foundation.\ntherankingroom.substack.com\n\n\n\n\nTracking Team Strength: Bayesian Inference for Football League Standings\nBayesian Machine Learning · London School of Economics · 2026\n\n\nPython Bayesian Inference Gibbs Sampling Kalman Filtering\n\n\nModelled evolving team strength across four seasons (2021–25) of FA Women’s Super League data using a Bayesian linear regression fit via Gibbs sampling and a Kalman filter for dynamic strength tracking. The Gibbs sampler achieved an RMSE of 1.440, narrowly outperforming OLS (1.441), while the Kalman filter reached 57.3% match outcome accuracy and correlated strongly (Spearman ~0.90–0.98) with actual league standings.\n\n\n\n\nF1 Miami Grand Prix Lap Time Dataset — SCORE Network\nPublished Case Study · The SCORE Network · 2026\n\n\nR Statistics Data Curation\n\n\nCo-authored a published case study and dataset (1,138 rows of lap-by-lap timing data from the 2023 F1 Miami Grand Prix) for the SCORE Network’s sports data repository, a resource used in statistics classrooms for teaching summary statistics, distribution analysis, and outlier detection. Available publicly with citation.\nKuduk & Ramler (2026) · DOI · Dataset page\n\n\n\n\nPredicting Flight Delay Severity at ORD, JFK & ATL\nDistributed Computing for Big Data · 2026\n\n\nPython Apache Spark MLlib Ensemble Learning GCP\n\n\nFramed flight delay prediction as a four-class severity classification problem (no delay, minor, major, severe/cancellation) using five years of US Bureau of Transportation Statistics data covering ~3.5M flights across three major hub airports. Built and evaluated six model configurations in Apache Spark MLlib — logistic regression, decision tree, and KNN baselines alongside bagging, boosting, and a stacking ensemble — comparing both predictive performance and distributed scalability metrics such as training time, speedup ratio, and memory usage.\n\n\n\n\nPredictive Forecasting of Citi Bike Station Demand in NYC\nDistributed Computing for Big Data · 2026\n\n\nPython Graph Attention Networks PyTorch Spatio-temporal\n\n\nDeveloped a spatio-temporal graph attention network (MWI-DSTGAT) to forecast hourly bike inflow and outflow at 700+ NYC Citi Bike stations, supporting smarter rebalancing logistics and reducing empty or full-station scenarios. Constructed a spatial graph from station coordinates and flow patterns, incorporated NYC hourly weather data via a dedicated injection mechanism, and benchmarked against LSTM, GRU, and ARIMA baselines across ~30M trip records spanning 2013–2023. Implemented in PyTorch, departing transparently from the assignment’s TensorFlow specification.\n\n\n\n\nF1 Popularity Growth & Sustainability Analysis\nManaging and Visualising Data · 2025/2026\n\n\nPython Pandas Plotly Seaborn REST APIs\n\n\nInvestigated the relationship between F1’s global popularity growth and its sustainability challenges across multiple decades of race calendar data. Integrated circuit location, attendance, and YouTube engagement data from the official F1 channel to explore how calendar expansion, track tenure, and travel intensity have evolved alongside fan demand. Analysed the impact of Drive to Survive on digital engagement trends and examined whether calendar geography has been optimised in line with F1’s net-zero-by-2030 commitment.\n\n\n\n\nInteractive F1 Qualifying Analysis\nStatistics SYE (Honors) - St. Lawrence University · 2024–2025\n\n\nR Shiny Data Viz\n\n\nBuilt an interactive Shiny application for exploring F1 telemetry and qualifying data across the 2018–2024 seasons. Users can compare two drivers head-to-head within a race or track a single driver’s performance over time through customizable, publication-quality visualizations.\nf1-animate\n\n\n\n\nAI-Augmented Physical Therapy App\nComputer Science SYE (Honors) - St. Lawrence University · 2024–2025\n\n\nFlutter PostgreSQL Docker\n\n\nDeveloped a cross-platform app for athletes and individuals managing chronic injuries, featuring scheduling, calendar views, and a customizable exercise library. Designed a relational data model for exercises, routines, and user progress, backed by a PostgreSQL database in Docker. Leveraged AI-assisted development workflows (ChatGPT, GitHub Copilot) throughout the build."
+  },
+  {
+    "objectID": "projects/physio-app/index.html",
+    "href": "projects/physio-app/index.html",
+    "title": "AI-Augmented Physical Therapy App",
+    "section": "",
+    "text": "Computer Science senior honors project, St. Lawrence University, 2024–25."
+  },
+  {
+    "objectID": "projects/physio-app/index.html#what-it-does",
+    "href": "projects/physio-app/index.html#what-it-does",
+    "title": "AI-Augmented Physical Therapy App",
+    "section": "What it does",
+    "text": "What it does\nA cross-platform app for athletes and individuals managing chronic injuries, with scheduling, calendar views and a customizable exercise library."
+  },
+  {
+    "objectID": "projects/physio-app/index.html#how-its-built",
+    "href": "projects/physio-app/index.html#how-its-built",
+    "title": "AI-Augmented Physical Therapy App",
+    "section": "How it’s built",
+    "text": "How it’s built\nI designed a relational data model for exercises, routines and user progress, backed by PostgreSQL running in Docker. The build used AI-assisted development workflows (ChatGPT and GitHub Copilot) throughout, which also fed into my summer research on generative AI in software development."
+  },
+  {
+    "objectID": "projects/f1-qualifying-shiny/index.html",
+    "href": "projects/f1-qualifying-shiny/index.html",
+    "title": "Interactive F1 Qualifying Analysis",
+    "section": "",
+    "text": "Statistics senior honors project, St. Lawrence University, 2024–25."
+  },
+  {
+    "objectID": "projects/f1-qualifying-shiny/index.html#what-it-does",
+    "href": "projects/f1-qualifying-shiny/index.html#what-it-does",
+    "title": "Interactive F1 Qualifying Analysis",
+    "section": "What it does",
+    "text": "What it does\nAn interactive Shiny application for exploring F1 telemetry and qualifying data from 2018–2024. Users can compare two drivers head-to-head within a race, or track a single driver’s performance over time, through customizable, publication-quality visualizations.\nI am actively working this to cache data rather than pull on each app load, in addition to adding data from the 2025 season"
+  },
+  {
+    "objectID": "projects/f1-qualifying-shiny/index.html#try-it",
+    "href": "projects/f1-qualifying-shiny/index.html#try-it",
+    "title": "Interactive F1 Qualifying Analysis",
+    "section": "Try it",
+    "text": "Try it\n\nCode: f1-animate\nLive app: https://stlawu.shinyapps.io/f1-qualifying-app/"
+  },
+  {
+    "objectID": "projects/flight-delays/index.html",
+    "href": "projects/flight-delays/index.html",
+    "title": "Predicting Flight Delay Severity at ORD, JFK & ATL",
+    "section": "",
+    "text": "Group project (four people), Distributed Computing for Big Data, LSE, 2026."
+  },
+  {
+    "objectID": "projects/flight-delays/index.html#the-question",
+    "href": "projects/flight-delays/index.html#the-question",
+    "title": "Predicting Flight Delay Severity at ORD, JFK & ATL",
+    "section": "The question",
+    "text": "The question\nKnowing a flight will be late is useful, but knowing it will be very late is what drives decisions. Can we predict delay severity at three major hubs, and does the approach scale?"
+  },
+  {
+    "objectID": "projects/flight-delays/index.html#approach",
+    "href": "projects/flight-delays/index.html#approach",
+    "title": "Predicting Flight Delay Severity at ORD, JFK & ATL",
+    "section": "Approach",
+    "text": "Approach\n\nData: 3.48M US Bureau of Transportation Statistics flights, 2018–2022, into Chicago O’Hare (ORD), JFK and Atlanta (ATL)\nTwo-stage framework: Stage 1 classifies delayed vs on-time. Stage 2 splits delayed flights into minor (15–45 min) and major (&gt;45 min)\nModels: logistic regression, random forest, gradient-boosted trees and a stacked ensemble, across 10 configurations in Spark MLlib\nEvaluation: time-based split, trained on 2019–21 and tested on 2022, so the model is judged on genuinely unseen future data"
+  },
+  {
+    "objectID": "projects/flight-delays/index.html#results",
+    "href": "projects/flight-delays/index.html#results",
+    "title": "Predicting Flight Delay Severity at ORD, JFK & ATL",
+    "section": "Results",
+    "text": "Results"
+  },
+  {
+    "objectID": "projects/flight-delays/index.html#my-contribution",
+    "href": "projects/flight-delays/index.html#my-contribution",
+    "title": "Predicting Flight Delay Severity at ORD, JFK & ATL",
+    "section": "My contribution",
+    "text": "My contribution\nI owned the data pipeline end to end: all data fetching, preprocessing and cleaning. I built the stacked ensemble model and wrote the data acquisition and preparation methodology, and I shared the proposal, exploratory analysis and report writing with the team."
+  },
+  {
+    "objectID": "projects/flight-delays/index.html#links",
+    "href": "projects/flight-delays/index.html#links",
+    "title": "Predicting Flight Delay Severity at ORD, JFK & ATL",
+    "section": "Links",
+    "text": "Links\n\nReport: TODO\nCode: TODO"
+  },
+  {
+    "objectID": "projects/f1-miami-gp/index.html",
+    "href": "projects/f1-miami-gp/index.html",
+    "title": "F1 Miami Grand Prix Lap Time Dataset",
+    "section": "",
+    "text": "Published case study, The SCORE Network, 2026. Kuduk & Ramler (2026)."
+  },
+  {
+    "objectID": "projects/f1-miami-gp/index.html#what-it-is",
+    "href": "projects/f1-miami-gp/index.html#what-it-is",
+    "title": "F1 Miami Grand Prix Lap Time Dataset",
+    "section": "What it is",
+    "text": "What it is\nA co-authored case study and dataset for the SCORE Network’s sports data repository: 1,138 rows of lap-by-lap timing data from the 2023 F1 Miami Grand Prix. It is used in statistics classrooms to teach summary statistics, distribution analysis and outlier detection."
+  },
+  {
+    "objectID": "projects/f1-miami-gp/index.html#access",
+    "href": "projects/f1-miami-gp/index.html#access",
+    "title": "F1 Miami Grand Prix Lap Time Dataset",
+    "section": "Access",
+    "text": "Access\nThe dataset is public and free to use with citation.\n\nDataset page\nDOI"
   },
   {
     "objectID": "contact.html",
@@ -35,45 +154,227 @@
     "text": "Email: norah.kuduk@gmail.com\nLinkedIn: linkedin.com/in/norah-kuduk\nGitHub: github.com/norah-kuduk"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
+    "objectID": "projects/wsl-bayesian/index.html",
+    "href": "projects/wsl-bayesian/index.html",
+    "title": "Tracking Team Strength: Bayesian Inference for the WSL",
+    "section": "",
+    "text": "Bayesian Machine Learning, London School of Economics, 2026."
+  },
+  {
+    "objectID": "projects/wsl-bayesian/index.html#the-question",
+    "href": "projects/wsl-bayesian/index.html#the-question",
+    "title": "Tracking Team Strength: Bayesian Inference for the WSL",
+    "section": "The question",
+    "text": "The question\nHow does team strength evolve over a season, and can we track it well in a league with far less data than the men’s game?"
+  },
+  {
+    "objectID": "projects/wsl-bayesian/index.html#approach",
+    "href": "projects/wsl-bayesian/index.html#approach",
+    "title": "Tracking Team Strength: Bayesian Inference for the WSL",
+    "section": "Approach",
+    "text": "Approach\nI modelled four seasons (2021–25) of FA Women’s Super League results with:\n\na Bayesian linear regression fit with Gibbs sampling, and\na Kalman filter for dynamic, match-by-match strength tracking."
+  },
+  {
+    "objectID": "projects/wsl-bayesian/index.html#results",
+    "href": "projects/wsl-bayesian/index.html#results",
+    "title": "Tracking Team Strength: Bayesian Inference for the WSL",
+    "section": "Results",
+    "text": "Results\n\nThe Gibbs sampler reached an RMSE of 1.440, narrowly ahead of OLS at 1.441\nThe Kalman filter reached 57.3% match outcome accuracy\nEstimated strengths correlated strongly with actual league standings (Spearman ~0.90–0.98)"
+  },
+  {
+    "objectID": "projects/wsl-bayesian/index.html#links",
+    "href": "projects/wsl-bayesian/index.html#links",
+    "title": "Tracking Team Strength: Bayesian Inference for the WSL",
+    "section": "Links",
+    "text": "Links\n\nCode: TODO"
+  },
+  {
+    "objectID": "projects/football-ranking/index.html",
+    "href": "projects/football-ranking/index.html",
+    "title": "Augmented Elo for Football Match Prediction",
+    "section": "",
+    "text": "MSc dissertation and capstone, London School of Economics, 2026. Built as part of a three-person capstone partnered with the Trilemma Foundation."
+  },
+  {
+    "objectID": "projects/football-ranking/index.html#the-question",
+    "href": "projects/football-ranking/index.html#the-question",
+    "title": "Augmented Elo for Football Match Prediction",
+    "section": "The question",
+    "text": "The question\nCan a rating system that learns team-strength adjustments directly from match data forecast football results better than canonical Elo, and how does it compare with established methods and the betting market?"
+  },
+  {
+    "objectID": "projects/football-ranking/index.html#result",
+    "href": "projects/football-ranking/index.html#result",
+    "title": "Augmented Elo for Football Match Prediction",
+    "section": "Result",
+    "text": "Result\nThe augmented system beats canonical Elo on out-of-sample log-loss. It is benchmarked against Dixon-Coles, the FIFA World Ranking and market-implied probabilities.\n\n\n\n\nModel\nOut-of-sample log-loss\n\n\n\n\nCanonical Elo\nTODO\n\n\nAugmented Elo (this work)\nTODO\n\n\nDixon-Coles\nTODO\n\n\nFIFA World Ranking\nTODO\n\n\nMarket-implied probabilities\nTODO"
+  },
+  {
+    "objectID": "projects/football-ranking/index.html#method",
+    "href": "projects/football-ranking/index.html#method",
+    "title": "Augmented Elo for Football Match Prediction",
+    "section": "Method",
+    "text": "Method\nThe framework extends Elo with learned team-strength adjustments, fit with a four-stage optimisation pipeline:\n\nBackpropagation through time to learn how ratings should update across a match sequence\nISTA for sparse feature selection\nSAGA for stochastic optimisation\nCross-validation for model selection"
+  },
+  {
+    "objectID": "projects/football-ranking/index.html#my-role",
+    "href": "projects/football-ranking/index.html#my-role",
+    "title": "Augmented Elo for Football Match Prediction",
+    "section": "My role",
+    "text": "My role\nI co-led the capstone, working with academic supervisors and the Trilemma Foundation. I built the shared data infrastructure so that every model was evaluated on identical data, traced data discrepancies back to their sources, and documented assumptions for reproducibility. The capstone also had a business-facing strand: a non-technical presentation of the findings."
+  },
+  {
+    "objectID": "projects/football-ranking/index.html#links",
+    "href": "projects/football-ranking/index.html#links",
+    "title": "Augmented Elo for Football Match Prediction",
+    "section": "Links",
+    "text": "Links\n\nThe Ranking Room\nCode: TODO"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "2024-2025, St. Lawrence University\n\nDeveloped an interactive Shiny application to analyze telemetry and qualifying data from Formula 1 races during the 2018 to 2024 seasons.\n\nThe project enables users to compare two drivers within the same race or track a single driver across different seasons.\n\nUsers can explore qualifying lap times and track performance metrics through customizable visualizations, enhancing engagement with complex motorsport data.\n\nTechnologies used include R, R Shiny, and advanced data visualization techniques.\n\nSource code is available on GitHub: f1-animate"
+    "text": "Selected work in forecasting, Bayesian modelling, large-scale ML and motorsport analytics.\n\n\n\n\n\n\n\n\n\n\n\n\nAugmented Elo for Football Match Prediction\n\n\n\nForecasting\n\nFootball\n\nOptimisation\n\nPyTorch\n\n\n\nA learned extension of Elo that beats the canonical system on out-of-sample log-loss.\n\n\n\n\n\n\n\n\n\n\nTracking Team Strength: Bayesian Inference for the WSL\n\n\n\nBayesian\n\nFootball\n\nTime Series\n\nPython\n\n\n\nBayesian regression and Kalman filtering to track evolving team strength in the FA Women’s Super League.\n\n\n\n\n\n\n\n\n\n\nPredicting Flight Delay Severity at ORD, JFK & ATL\n\n\n\nBig Data\n\nSpark\n\nEnsemble Learning\n\nGCP\n\n\n\nA two-stage Spark MLlib pipeline that predicts whether a flight will be delayed and how badly, on 3.48M flights.\n\n\n\n\n\n\n\n\n\n\nForecasting Citi Bike Station Demand in NYC\n\n\n\nDeep Learning\n\nPyTorch\n\nGraph Neural Networks\n\nForecasting\n\n\n\nA spatio-temporal graph attention network for hourly bike inflow and outflow at 700+ stations.\n\n\n\n\n\n\n\n\n\n\nF1 Miami Grand Prix Lap Time Dataset\n\n\n\nMotorsport\n\nR\n\nStatistics\n\nData Curation\n\n\n\nA published case study and dataset for the SCORE Network, used to teach statistics.\n\n\n\n\n\n\n\n\n\n\nF1 Popularity Growth & Sustainability Analysis\n\n\n\nMotorsport\n\nPython\n\nData Visualisation\n\nPlotly\n\n\n\nHow F1’s fan growth squares with calendar expansion, travel intensity and its net-zero-by-2030 goal.\n\n\n\n\n\n\n\n\n\n\nInteractive F1 Qualifying Analysis\n\n\n\nMotorsport\n\nR\n\nShiny\n\nData Visualisation\n\n\n\nA Shiny app for comparing F1 drivers head-to-head across the 2018–2024 seasons.\n\n\n\n\n\n\n\n\n\n\nAI-Augmented Physical Therapy App\n\n\n\nFlutter\n\nPostgreSQL\n\nDocker\n\nApp Development\n\n\n\nA cross-platform Flutter app for athletes and people managing chronic injuries.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "projects.html#interactive-analysis-of-formula-1-qualifying-data",
-    "href": "projects.html#interactive-analysis-of-formula-1-qualifying-data",
-    "title": "Projects",
+    "objectID": "projects/citibike-gat/index.html",
+    "href": "projects/citibike-gat/index.html",
+    "title": "Forecasting Citi Bike Station Demand in NYC",
     "section": "",
-    "text": "2024-2025, St. Lawrence University\n\nDeveloped an interactive Shiny application to analyze telemetry and qualifying data from Formula 1 races during the 2018 to 2024 seasons.\n\nThe project enables users to compare two drivers within the same race or track a single driver across different seasons.\n\nUsers can explore qualifying lap times and track performance metrics through customizable visualizations, enhancing engagement with complex motorsport data.\n\nTechnologies used include R, R Shiny, and advanced data visualization techniques.\n\nSource code is available on GitHub: f1-animate"
+    "text": "Distributed Computing for Big Data, LSE, 2026."
   },
   {
-    "objectID": "projects.html#ai-in-app-development-with-flutter",
-    "href": "projects.html#ai-in-app-development-with-flutter",
-    "title": "Projects",
-    "section": "AI in App Development with Flutter",
-    "text": "AI in App Development with Flutter\n\nDeveloped a cross-platform physical therapy app aimed at athletes and individuals managing chronic injuries.\n\nThe app includes scheduling and calendar views for therapy routines, providing a robust set of standard exercises plus user customization options.\n\nBuilt using Flutter and Dart for a responsive, user-friendly interface across platforms.\n\nUtilized a PostgreSQL database deployed in a Docker container for managing exercise data, routine configurations, and user progress.\n\nServer-side endpoints facilitate interaction with the database, ensuring efficient data handling.\n\nIntegrated AI tools like ChatGPT and GitHub Copilot to assist with coding, debugging, and problem-solving during development.\n\nDesigned a relational data model for storing exercises, routines, repetitions, and customizations.\n\nThis project reflects modern AI-augmented software development and cross-platform design trends in health technology."
+    "objectID": "projects/citibike-gat/index.html#the-question",
+    "href": "projects/citibike-gat/index.html#the-question",
+    "title": "Forecasting Citi Bike Station Demand in NYC",
+    "section": "The question",
+    "text": "The question\nCan we forecast hourly bike inflow and outflow at each station well enough to support rebalancing and reduce empty or full stations?"
   },
   {
-    "objectID": "experience.html",
-    "href": "experience.html",
-    "title": "Experience",
+    "objectID": "projects/citibike-gat/index.html#approach",
+    "href": "projects/citibike-gat/index.html#approach",
+    "title": "Forecasting Citi Bike Station Demand in NYC",
+    "section": "Approach",
+    "text": "Approach\nI built a spatio-temporal graph attention network (MWI-DSTGAT) for 700+ NYC Citi Bike stations. The spatial graph comes from station coordinates and flow patterns, and hourly NYC weather enters through a dedicated injection mechanism. I benchmarked it against LSTM, GRU and ARIMA baselines across ~30M trips spanning 2013–2023. It is implemented in PyTorch, a deliberate and documented departure from the assignment’s TensorFlow specification."
+  },
+  {
+    "objectID": "projects/citibike-gat/index.html#results",
+    "href": "projects/citibike-gat/index.html#results",
+    "title": "Forecasting Citi Bike Station Demand in NYC",
+    "section": "Results",
+    "text": "Results"
+  },
+  {
+    "objectID": "projects/citibike-gat/index.html#links",
+    "href": "projects/citibike-gat/index.html#links",
+    "title": "Forecasting Citi Bike Station Demand in NYC",
+    "section": "Links",
+    "text": "Links\n\nCode: TODO"
+  },
+  {
+    "objectID": "projects/f1-popularity/index.html",
+    "href": "projects/f1-popularity/index.html",
+    "title": "F1 Popularity Growth & Sustainability Analysis",
     "section": "",
-    "text": "Teaching Assistant & Mentor | Jan 2023 – May 2025\n- Assisted in Techniques of Computer Science and Database Systems courses\n- Hosted weekly office hours, graded assignments, and reviewed SQL/Java code\n- Mentored peers in programming, math, and R-based statistics\nSummer Research Fellow | Jun 2024 – Aug 2024\n- Developed a physical therapy app through Flutter; containerized PostgreSQL databases\n- Explored AI integration for software development optimization"
+    "text": "Managing and Visualising Data, LSE, 2025/26."
   },
   {
-    "objectID": "experience.html#st.-lawrence-university",
-    "href": "experience.html#st.-lawrence-university",
-    "title": "Experience",
+    "objectID": "projects/f1-popularity/index.html#the-question",
+    "href": "projects/f1-popularity/index.html#the-question",
+    "title": "F1 Popularity Growth & Sustainability Analysis",
+    "section": "The question",
+    "text": "The question\nFormula 1’s audience has grown sharply. Has its race calendar grown in a way that is compatible with its net-zero-by-2030 commitment?"
+  },
+  {
+    "objectID": "projects/f1-popularity/index.html#approach",
+    "href": "projects/f1-popularity/index.html#approach",
+    "title": "F1 Popularity Growth & Sustainability Analysis",
+    "section": "Approach",
+    "text": "Approach\nI combined circuit location, attendance and YouTube engagement data from the official F1 channel (via REST APIs) to look at how calendar expansion, track tenure and travel intensity have evolved alongside fan demand. I also analysed the effect of Drive to Survive on digital engagement and examined whether calendar geography has been optimised for sustainability."
+  },
+  {
+    "objectID": "projects/f1-popularity/index.html#findings",
+    "href": "projects/f1-popularity/index.html#findings",
+    "title": "F1 Popularity Growth & Sustainability Analysis",
+    "section": "Findings",
+    "text": "Findings"
+  },
+  {
+    "objectID": "projects/f1-popularity/index.html#links",
+    "href": "projects/f1-popularity/index.html#links",
+    "title": "F1 Popularity Growth & Sustainability Analysis",
+    "section": "Links",
+    "text": "Links\n\nCode: TODO"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Norah Kuduk",
     "section": "",
-    "text": "Teaching Assistant & Mentor | Jan 2023 – May 2025\n- Assisted in Techniques of Computer Science and Database Systems courses\n- Hosted weekly office hours, graded assignments, and reviewed SQL/Java code\n- Mentored peers in programming, math, and R-based statistics\nSummer Research Fellow | Jun 2024 – Aug 2024\n- Developed a physical therapy app through Flutter; containerized PostgreSQL databases\n- Explored AI integration for software development optimization"
+    "text": "LinkedIn\n  \n  \n    \n     Github\n  \n  \n    \n     Resume\n  \n\n  \n  \nI build forecasting and statistical models that turn messy real-world data into decisions. I recently completed an MSc in Data Science at the London School of Economics (Distinction), where my dissertation extends the Elo rating system for football match prediction and beats canonical Elo on out-of-sample log-loss. Before that I studied Computer Science and Statistics at St. Lawrence University.\nI’m looking for data science and analytics roles in the US or London, especially commercial analytics in sports and entertainment, with a particular interest in betting and motorsport. I’m open to strong opportunities in other industries too. Coaching competitive swimming and mentoring students has taught me to explain technical ideas to different audiences, and I’d bring that to a team.\nIf anything here interests you, feel free to reach out!\n\n\n\nAugmented Elo for football match prediction: a learned extension of Elo, benchmarked against Dixon-Coles, FIFA rankings and market odds\nFlight delay severity prediction: a two-stage Spark MLlib pipeline on 3.48M flights\nBayesian tracking of WSL team strength: Gibbs sampling and Kalman filtering on women’s football data\nF1 Miami Grand Prix dataset: a published teaching dataset for the SCORE Network\n\nSee all projects\n\n\n\nThe London School of Economics and Political Science | London, UK MSc in Data Science | Sept 2025 – Sept 2026\nSt. Lawrence University | Canton, NY, USA BSc in Computer Science and Statistics | Aug 2021 – May 2025\n\n\n\nLanguages: Python, Java, SQL, R\nML & Analytics: PyTorch, Apache Spark MLlib, Scikit-learn, PySpark, BigQuery, Bayesian Inference, Machine Learning, Deep Learning\nVisualisation: Shiny, Plotly, Seaborn, ggplot2, Dash, Tableau\nTools & Infrastructure: Docker, PostgreSQL, GCP, Flutter, Git"
   },
   {
-    "objectID": "experience.html#rivertown-aquatics",
-    "href": "experience.html#rivertown-aquatics",
-    "title": "Experience",
-    "section": "Rivertown Aquatics",
-    "text": "Rivertown Aquatics\nSwim Coach & Instructor | 2017 – 2025\n- Led training sessions and maintained swimmer performance schedules\n- Emphasized communication, teamwork, and aerobic endurance coaching - Organized swim meets and managed event logistics"
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Norah Kuduk",
+    "section": "",
+    "text": "Augmented Elo for football match prediction: a learned extension of Elo, benchmarked against Dixon-Coles, FIFA rankings and market odds\nFlight delay severity prediction: a two-stage Spark MLlib pipeline on 3.48M flights\nBayesian tracking of WSL team strength: Gibbs sampling and Kalman filtering on women’s football data\nF1 Miami Grand Prix dataset: a published teaching dataset for the SCORE Network\n\nSee all projects"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Norah Kuduk",
+    "section": "",
+    "text": "The London School of Economics and Political Science | London, UK MSc in Data Science | Sept 2025 – Sept 2026\nSt. Lawrence University | Canton, NY, USA BSc in Computer Science and Statistics | Aug 2021 – May 2025"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Norah Kuduk",
+    "section": "",
+    "text": "Languages: Python, Java, SQL, R\nML & Analytics: PyTorch, Apache Spark MLlib, Scikit-learn, PySpark, BigQuery, Bayesian Inference, Machine Learning, Deep Learning\nVisualisation: Shiny, Plotly, Seaborn, ggplot2, Dash, Tableau\nTools & Infrastructure: Docker, PostgreSQL, GCP, Flutter, Git"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Download as PDF\nnorah.kuduk@gmail.com | linkedin.com/in/norah-kuduk | github.com/norah-kuduk"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nThe London School of Economics and Political Science | London, UK | Sep. 2025 – Sep. 2026 MSc, Data Science (Grade: Distinction): Machine Learning, Distributed Computing for Big Data, Deep Learning, Bayesian Machine Learning\nSt. Lawrence University | Canton, NY | Aug. 2021 – May 2025 BSc, Computer Science and Statistics (GPA: 3.95/4.00): Algorithm Analysis, Artificial Intelligence, Database Systems, Probability, Mathematical Statistics"
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "CV",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nLanguages: Python, R, SQL, Java, Dart, C\nData, Cloud & ML: GCP, Apache Spark, BigQuery, PostgreSQL, Docker, PyTorch, Scikit-learn, Jupyter\nTools & Software: Git, RStudio, Flutter, Tableau, Minitab, Microsoft Office, Google Suite"
+  },
+  {
+    "objectID": "cv.html#relevant-projects",
+    "href": "cv.html#relevant-projects",
+    "title": "CV",
+    "section": "Relevant Projects",
+    "text": "Relevant Projects\nFootball Ranking Systems Framework | Nov. 2025 – Sep. 2026\n\nBuilt a four-stage optimization pipeline (BPTT, ISTA, SAGA, cross-validation) extending canonical Elo with learned team-strength adjustments, outperforming Elo on out-of-sample log-loss and benchmarked against historical betting odds.\nCo-led the capstone with academic supervisors and industry partner Trilemma Foundation, building shared data infrastructure for consistent model evaluation and documenting assumptions for reproducibility.\nPresented findings to a non-technical business audience, translating model results into actionable insight.\n\nBayesian Inference for Football League Standings | Apr. 2026 – Jun. 2026\n\nModeled evolving team strength over four seasons of WSL data via Gibbs sampling and Kalman filtering.\nAddressed data quality and availability gaps in women’s football by adapting the model to account for the added uncertainty.\n\nFlight Delay Severity Prediction (ORD, JFK, ATL) | Mar. 2026 – May 2026\n\nFramed delay prediction as a two-stage binary problem (delayed vs. on-time, minor 15–45 min vs. major &gt;45 min) using ~3.5M BTS flights from 2018–2022, with a time-based split (train 2019–21, test 2022).\nOwned data acquisition, preprocessing and cleaning end to end, and built the stacked ensemble; compared 10 Spark MLlib configurations (logistic regression, random forest, gradient-boosted trees, stacking).\n\nF1 Popularity Growth & Sustainability Analysis | Nov. 2025 – Jan. 2026\n\nAnalyzed decades of F1 calendar, attendance and YouTube engagement data to assess fan demand growth, the Drive to Survive effect, and whether calendar geography fits the net-zero-by-2030 goal.\n\nF1 Miami Grand Prix Lap Time Dataset | The SCORE Network | 2026\n\nCo-authored a published case study and dataset used in statistics classrooms to teach summary statistics and outlier detection (Kuduk & Ramler, 2026; osf.io/7t34f)."
+  },
+  {
+    "objectID": "cv.html#work-experience",
+    "href": "cv.html#work-experience",
+    "title": "CV",
+    "section": "Work Experience",
+    "text": "Work Experience\nWater Safety Instructor, Lifeguard & Swim Coach | Rivertown Aquatics | May 2017 – Present\n\nManaged the swim academy’s CRM, tracking enrollments, automating parent and member communications, and maintaining scheduling data to keep classes and sessions organized.\nUSA Swimming certified coach; designed training programs focused on stroke technique and endurance for competitive youth swimmers, leading the team to an undefeated dual-meet season and second place at championships.\nHead lifeguard supervising up to twelve guards, managing pool operations and communicating with patrons; water safety instructor teaching swim lessons to ages 4–15 at all ability levels.\n\nPeer Mentor and Teaching Assistant | St. Lawrence University | Jan. 2023 – May 2025\n\nDelivered one-on-one and group mentoring in mathematics, statistics, and computer science to 10–20 students weekly, translating technical concepts for varied audiences.\nSupported five semesters of undergraduate teaching in Database Systems and Techniques of Computer Science, including SQL instruction, written feedback, and office hours.\n\nSummer Research Fellow | St. Lawrence University | Jun. 2024 – Aug. 2024\n\nSecured competitive fellowship funding to scope, design, and deliver a cross-platform physical therapy application using Flutter and a PostgreSQL relational database.\nConducted structured research into the effectiveness of generative AI tools in data and development workflows, synthesizing all findings into a written report."
+  },
+  {
+    "objectID": "cv.html#leadership-activities",
+    "href": "cv.html#leadership-activities",
+    "title": "CV",
+    "section": "Leadership & Activities",
+    "text": "Leadership & Activities\nNCAA DIII Varsity Athlete, Swimming | St. Lawrence University | Aug. 2021 – May 2025\n\nServed as team captain senior year and Student-Athlete Advisory Committee representative (2022–23), coordinating team events and advocating for student-athlete interests with the athletic department.\n\nTreasurer / Member, Commons College | St. Lawrence University | Mar. 2023 – May 2025\n\nManaged the community’s annual budget and organized campus-wide events (50–250+ attendees) as Treasurer of a competitive living and learning community."
   }
 ]

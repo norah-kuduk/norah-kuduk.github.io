@@ -1,0 +1,21 @@
+---
+title: "F1 Popularity Growth & Sustainability Analysis"
+description: "How F1's fan growth squares with calendar expansion, travel intensity and its net-zero-by-2030 goal."
+date: 2026-01-15
+categories: [Motorsport, Python, Data Visualisation, Plotly]
+# image: thumbnail.png   # TODO
+---
+
+*Managing and Visualising Data, LSE, 2025/26.*
+
+## The question
+Formula 1's audience has grown sharply. Has its race calendar grown in a way that is compatible with its net-zero-by-2030 commitment?
+
+## Approach
+I combined circuit location, attendance and YouTube engagement data from the official F1 channel (via REST APIs) to look at how calendar expansion, track tenure and travel intensity have evolved alongside fan demand. I also analysed the effect of *Drive to Survive* on digital engagement and examined whether calendar geography has been optimised for sustainability.
+
+## Findings
+<!-- TODO: add 2-3 headline findings and your best Plotly chart -->
+
+## Links
+- Code: TODO

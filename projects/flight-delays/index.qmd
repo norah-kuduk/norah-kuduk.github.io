@@ -1,0 +1,28 @@
+---
+title: "Predicting Flight Delay Severity at ORD, JFK & ATL"
+description: "A two-stage Spark MLlib pipeline that predicts whether a flight will be delayed and how badly, on 3.48M flights."
+date: 2026-05-15
+categories: [Big Data, Spark, Ensemble Learning, GCP]
+# image: thumbnail.png   # TODO
+---
+
+*Group project (four people), Distributed Computing for Big Data, LSE, 2026.*
+
+## The question
+Knowing a flight will be late is useful, but knowing it will be *very* late is what drives decisions. Can we predict delay severity at three major hubs, and does the approach scale?
+
+## Approach
+- **Data:** 3.48M US Bureau of Transportation Statistics flights, 2018–2022, into Chicago O'Hare (ORD), JFK and Atlanta (ATL)
+- **Two-stage framework:** Stage 1 classifies delayed vs on-time. Stage 2 splits delayed flights into minor (15–45 min) and major (>45 min)
+- **Models:** logistic regression, random forest, gradient-boosted trees and a stacked ensemble, across 10 configurations in Spark MLlib
+- **Evaluation:** time-based split, trained on 2019–21 and tested on 2022, so the model is judged on genuinely unseen future data
+
+## Results
+<!-- TODO: add your headline metrics and one comparison chart -->
+
+## My contribution
+I owned the data pipeline end to end: all data fetching, preprocessing and cleaning. I built the stacked ensemble model and wrote the data acquisition and preparation methodology, and I shared the proposal, exploratory analysis and report writing with the team.
+
+## Links
+- Report: TODO
+- Code: TODO

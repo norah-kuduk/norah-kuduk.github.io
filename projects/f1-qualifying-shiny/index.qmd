@@ -1,0 +1,18 @@
+---
+title: "Interactive F1 Qualifying Analysis"
+description: "A Shiny app for comparing F1 drivers head-to-head across the 2018–2024 seasons."
+date: 2025-05-01
+categories: [Motorsport, R, Shiny, Data Visualisation]
+# image: thumbnail.png   # TODO: a screenshot of the app
+---
+
+*Statistics senior honors project, St. Lawrence University, 2024–25.*
+
+## What it does
+An interactive Shiny application for exploring F1 telemetry and qualifying data from 2018–2024. Users can compare two drivers head-to-head within a race, or track a single driver's performance over time, through customizable, publication-quality visualizations.
+
+I am actively working this to cache data rather than pull on each app load, in addition to adding data from the 2025 season
+
+## Try it
+- Code: [f1-animate](https://github.com/norah-kuduk/f1-animate)
+- Live app: [https://stlawu.shinyapps.io/f1-qualifying-app/](https://stlawu.shinyapps.io/f1-qualifying-app/)

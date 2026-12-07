@@ -1,0 +1,40 @@
+---
+title: "Augmented Elo for Football Match Prediction"
+description: "A learned extension of Elo that beats the canonical system on out-of-sample log-loss."
+date: 2026-09-01
+categories: [Forecasting, Football, Optimisation, PyTorch]
+# image: thumbnail.png   # TODO: your best figure
+---
+
+*MSc dissertation and capstone, London School of Economics, 2026. Built as part of a three-person capstone partnered with the Trilemma Foundation.*
+
+## The question
+Can a rating system that learns team-strength adjustments directly from match data forecast football results better than canonical Elo, and how does it compare with established methods and the betting market?
+
+## Result
+The augmented system beats canonical Elo on out-of-sample log-loss. It is benchmarked against Dixon-Coles, the FIFA World Ranking and market-implied probabilities.
+
+<!-- TODO: replace with your real numbers and a calibration plot -->
+
+| Model | Out-of-sample log-loss |
+|---|---|
+| Canonical Elo | TODO |
+| Augmented Elo (this work) | TODO |
+| Dixon-Coles | TODO |
+| FIFA World Ranking | TODO |
+| Market-implied probabilities | TODO |
+
+## Method
+The framework extends Elo with learned team-strength adjustments, fit with a four-stage optimisation pipeline:
+
+1. **Backpropagation through time** to learn how ratings should update across a match sequence
+2. **ISTA** for sparse feature selection
+3. **SAGA** for stochastic optimisation
+4. **Cross-validation** for model selection
+
+## My role
+I co-led the capstone, working with academic supervisors and the Trilemma Foundation. I built the shared data infrastructure so that every model was evaluated on identical data, traced data discrepancies back to their sources, and documented assumptions for reproducibility. The capstone also had a business-facing strand: a non-technical presentation of the findings.
+
+## Links
+- [The Ranking Room](https://therankingroom.substack.com)
+- Code: TODO

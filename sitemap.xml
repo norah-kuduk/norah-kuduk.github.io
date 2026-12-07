@@ -1,27 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://norah-kuduk.github.io/index.html</loc>
-    <lastmod>2026-07-08T17:38:20.166Z</lastmod>
+    <loc>https://norah-kuduk.github.io/cv.html</loc>
+    <lastmod>2026-12-07T22:28:34.783Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/physio-app/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.796Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/f1-qualifying-shiny/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.795Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/f1-popularity/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.795Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.796Z</lastmod>
   </url>
   <url>
     <loc>https://norah-kuduk.github.io/slu_coursework.html</loc>
-    <lastmod>2026-07-08T17:38:20.170Z</lastmod>
+    <lastmod>2026-12-07T22:28:34.796Z</lastmod>
   </url>
   <url>
-    <loc>https://norah-kuduk.github.io/projects.html</loc>
-    <lastmod>2026-07-08T17:38:20.168Z</lastmod>
+    <loc>https://norah-kuduk.github.io/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.793Z</lastmod>
   </url>
   <url>
     <loc>https://norah-kuduk.github.io/experience.html</loc>
-    <lastmod>2026-07-08T17:38:20.166Z</lastmod>
-  </url>
-  <url>
-    <loc>https://norah-kuduk.github.io/contact.html</loc>
-    <lastmod>2026-07-08T17:38:20.156Z</lastmod>
+    <lastmod>2026-12-07T22:28:34.793Z</lastmod>
   </url>
   <url>
     <loc>https://norah-kuduk.github.io/coursework.html</loc>
-    <lastmod>2026-07-08T17:38:20.156Z</lastmod>
+    <lastmod>2026-12-07T22:28:34.783Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/contact.html</loc>
+    <lastmod>2026-12-07T22:28:34.783Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects.html</loc>
+    <lastmod>2026-12-07T22:28:34.795Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/citibike-gat/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.795Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/wsl-bayesian/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.796Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/flight-delays/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.795Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/football-ranking/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.796Z</lastmod>
+  </url>
+  <url>
+    <loc>https://norah-kuduk.github.io/projects/f1-miami-gp/index.html</loc>
+    <lastmod>2026-12-07T22:28:34.795Z</lastmod>
   </url>
 </urlset>

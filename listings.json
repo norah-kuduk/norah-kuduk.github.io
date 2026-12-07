@@ -1,0 +1,15 @@
+[
+  {
+    "listing": "/projects/index.html",
+    "items": [
+      "/projects/football-ranking/index.html",
+      "/projects/wsl-bayesian/index.html",
+      "/projects/flight-delays/index.html",
+      "/projects/citibike-gat/index.html",
+      "/projects/f1-miami-gp/index.html",
+      "/projects/f1-popularity/index.html",
+      "/projects/f1-qualifying-shiny/index.html",
+      "/projects/physio-app/index.html"
+    ]
+  }
+]

@@ -3,7 +3,7 @@ title: "Interactive F1 Qualifying Analysis"
 description: "A Shiny app for comparing F1 drivers head-to-head across the 2018–2024 seasons."
 date: 2025-05-01
 categories: [Motorsport, R, Shiny, Data Visualisation]
-# image: thumbnail.png   # TODO: a screenshot of the app
+image: f1anim.png   
 ---
 
 *Statistics senior honors project, St. Lawrence University, 2024–25.*

@@ -3,7 +3,7 @@ title: "Augmented Elo for Football Match Prediction"
 description: "A learned extension of Elo that beats the canonical system on out-of-sample log-loss."
 date: 2026-09-01
 categories: [Forecasting, Football, Optimisation, PyTorch]
-# image: thumbnail.png   # TODO: your best figure
+image: rating_trajectories.png   # TODO: your best figure
 ---
 
 *MSc dissertation and capstone, London School of Economics, 2026. Built as part of a three-person capstone partnered with the Trilemma Foundation.*

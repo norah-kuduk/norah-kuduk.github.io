@@ -3,7 +3,7 @@ title: "F1 Miami Grand Prix Lap Time Dataset"
 description: "A published case study and dataset for the SCORE Network, used to teach statistics."
 date: 2026-03-01
 categories: [Motorsport, R, Statistics, Data Curation]
-# image: thumbnail.png   # TODO
+image: 'scoreposter-1.png'
 ---
 
 *Published case study, The SCORE Network, 2026. Kuduk & Ramler (2026).*

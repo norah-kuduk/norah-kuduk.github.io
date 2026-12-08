@@ -3,7 +3,7 @@ title: "AI-Augmented Physical Therapy App"
 description: "A cross-platform Flutter app for athletes and people managing chronic injuries."
 date: 2025-04-01
 categories: [Flutter, PostgreSQL, Docker, App Development]
-# image: thumbnail.png   # TODO
+image: ptapp.png   # TODO
 ---
 
 *Computer Science senior honors project, St. Lawrence University, 2024–25.*

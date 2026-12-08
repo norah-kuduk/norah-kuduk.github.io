@@ -3,7 +3,7 @@ title: "Predicting Flight Delay Severity at ORD, JFK & ATL"
 description: "A two-stage Spark MLlib pipeline that predicts whether a flight will be delayed and how badly, on 3.48M flights."
 date: 2026-05-15
 categories: [Big Data, Spark, Ensemble Learning, GCP]
-# image: thumbnail.png   # TODO
+image: flightdelaystacking.png   # TODO
 ---
 
 *Group project (four people), Distributed Computing for Big Data, LSE, 2026.*

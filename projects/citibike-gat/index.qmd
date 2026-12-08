@@ -3,7 +3,7 @@ title: "Forecasting Citi Bike Station Demand in NYC"
 description: "A spatio-temporal graph attention network for hourly bike inflow and outflow at 700+ stations."
 date: 2026-04-15
 categories: [Deep Learning, PyTorch, Graph Neural Networks, Forecasting]
-# image: thumbnail.png   # TODO
+image: 'citibike.png'
 ---
 
 *Distributed Computing for Big Data, LSE, 2026.*

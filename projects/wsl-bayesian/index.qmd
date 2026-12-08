@@ -3,7 +3,7 @@ title: "Tracking Team Strength: Bayesian Inference for the WSL"
 description: "Bayesian regression and Kalman filtering to track evolving team strength in the FA Women's Super League."
 date: 2026-06-15
 categories: [Bayesian, Football, Time Series, Python]
-# image: thumbnail.png   # TODO
+image: task2_strengths.png   # TODO
 ---
 
 *Bayesian Machine Learning, London School of Economics, 2026.*

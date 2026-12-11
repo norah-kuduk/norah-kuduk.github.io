@@ -15,13 +15,13 @@ about:
       href: https://github.com/norah-kuduk
     - icon: file-earmark-pdf
       text: Resume
-      href: Norah_Kuduk_Resume.pdf
+      href: Norah_Kuduk_Resume_Dec26.pdf
 ---
 :::{#hero-heading}
 
-I build forecasting and statistical models that turn messy real-world data into decisions. I recently completed an MSc in Data Science at the London School of Economics (Distinction), where my dissertation extends the Elo rating system for football match prediction and beats canonical Elo on out-of-sample log-loss. Before that I studied Computer Science and Statistics at St. Lawrence University.
+I recently completed an MSc in Data Science at the London School of Economics (Distinction), where my dissertation extends the Elo rating system for football match prediction and beats canonical Elo on out-of-sample log-loss. Before that I studied Computer Science and Statistics at St. Lawrence University.
 
-I'm looking for data science and analytics roles in the US or London, especially commercial analytics in sports and entertainment, with a particular interest in betting and motorsport. I'm open to strong opportunities in other industries too. Coaching competitive swimming and mentoring students has taught me to explain technical ideas to different audiences, and I'd bring that to a team.
+I'm looking for data science and analytics roles in the US or London, especially commercial analytics in sports, travel, and entertainment. I'm open to strong opportunities in other industries too. Coaching competitive swimming and peer-mentoring college students in technical classes has taught me to explain ideas to varied audiences, and I'd bring that to a team.
 
 If anything here interests you, feel free to reach out!
 
